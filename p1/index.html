@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arjun's Kitchen | Authentic Kerala Cuisine in the UK</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="logo">Arjun's <span>Kitchen</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
+      <nav id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Our Specials</a></li>
+          <li><a href="#chefs">Meet the Chefs</a></li>
+          <li><a href="#book" class="btn-nav">Book / Pop-Up Info</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section with Banana Leaf Sadhya -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="popup-badge">Flagship Venue Coming Soon</span>
+        <h1>Arjun's <br><span>Kitchen</span></h1>
+        <p class="tagline">Where authentic Kerala taste meets culinary craft.</p>
+        <p class="hero-desc">Led by Head Chef Arjun and his Keralite culinary team, bringing traditional banana-leaf Sadhyas, coastal seafood, and slow-roasted Malabar favourites to the UK.</p>
+        <div class="hero-btns">
+          <a href="#menu" class="btn btn-primary">Explore Our Specials</a>
+          <a href="#chefs" class="btn btn-outline">Meet Chef Arjun</a>
+        </div>
+      </div>
+
+      <!-- Banana Leaf Image -->
+      <div class="hero-visual">
+        <div class="leaf-frame">
+          <img id="heroLeaf" src="sadhya0.png" alt="Traditional Kerala Sadhya" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu / Our Specials with Photos for Every Dish -->
+  <section id="menu" class="section menu-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">Freshly Prepared</span>
+        <h2>Our Specials</h2>
+        <p>Every dish is cooked to order by Chef Arjun's team. Prices in GBP (£).</p>
+      </div>
+
+      <!-- Category Filter -->
+      <div class="filter-btns">
+        <button class="filter-btn active" data-filter="all">All Dishes</button>
+        <button class="filter-btn" data-filter="sadhya">Sadhya & Mains</button>
+        <button class="filter-btn" data-filter="breads">Parotta & Starters</button>
+        <button class="filter-btn" data-filter="biryani">Biryani & Curries</button>
+      </div>
+
+
+      <!-- Photo Menu Grid -->
+      <div class="menu-grid">
+        <article class="menu-card" data-category="sadhya">
+          <div class="dish-img" id="sadhyaTarget">
+            <img src="sadhya0.png" alt="Traditional Kerala Sadhya" />
+            <span class="dish-badge">Signature</span>
+          </div>
+          <div class="dish-info">
+            <div class="menu-head">
+              <h3>Traditional Kerala Sadhya</h3>
+              <span class="price">£16.95</span>
+            </div>
+            <p>Full banana-leaf feast with Matta rice, sambar, avial, thoran, pachadi, pappadam, and payasam.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="breads">
+          <div class="dish-img">
+            <img src="porottaBeef.png" alt="Parotta & Beef Roast" />
+          </div>
+          <div class="dish-info">
+            <div class="menu-head">
+              <h3>Malabar Parotta & Beef Roast</h3>
+              <span class="price">£13.50</span>
+            </div>
+            <p>Two hand-tossed flaky layered parottas served with slow-roasted black pepper beef & coconut slivers.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="breads">
+          <div class="dish-img">
+            <img src="pazhamPori.png" alt="Pazham pori" />
+          </div>
+          <div class="dish-info">
+            <div class="menu-head">
+              <h3>Pazham Pori</h3>
+              <span class="price">£5.95</span>
+            </div>
+            <p>Sweet ripe plantain fritters dipped in golden batter and fried crisp, served with traditional chutneys.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="biryani">
+          <div class="dish-img">
+            <img src="butterChicken0.png" alt="Butter Chicken" />
+          </div>
+          <div class="dish-info">
+            <div class="menu-head">
+              <h3>Chef Arjun's Butter Chicken</h3>
+              <span class="price">£13.95</span>
+            </div>
+            <p>Chargrilled chicken tikka simmered in a velvety tomato, cashew, and fenugreek butter sauce.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="biryani">
+          <div class="dish-img">
+            <img src="Biriyani0.png" alt="Thalassery Dum Biryani" />
+            <span class="dish-badge">Most Popular</span>
+          </div>
+          <div class="dish-info">
+            <div class="menu-head">
+              <h3>Thalassery Chicken Dum Biryani</h3>
+              <span class="price">£14.50</span>
+            </div>
+            <p>Fragrant short-grain Kaima rice sealed and slow-cooked with caramelised onions, cashews, and spices.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="sadhya">
+          <div class="dish-img">
+            <img src="fishMolly.png" alt="Alleppey Fish Moilee" />
+          </div>
+          <div class="dish-info">
+            <div class="menu-head">
+              <h3>Alleppey Fish Moilee</h3>
+              <span class="price">£15.50</span>
+            </div>
+            <p>Pan-seared kingfish gently poached in golden coconut milk, ginger, curry leaves, and green chillies.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us / Meet the Chefs -->
+  <section id="chefs" class="section chefs-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="tag">About Us &bull; The Culinary Team</span>
+        <h2>Cooked with Heart by Chef Arjun & Team</h2>
+        <p>We are three chefs from Kerala passionate about sharing our homeland's true flavours across the UK. Currently hosting our kitchen residency while preparing our permanent home— follow the chefs, follow the flavour.</p>
+      </div>
+
+      <div class="chefs-grid">
+        <div class="chef-card featured-chef">
+          <div class="chef-avatar">A</div>
+          <span class="role">Head Chef & Co-Founder</span>
+          <h3>Chef Arjun</h3>
+          <p>Trained in traditional Malabar and Travancore kitchens, Chef Arjun leads every menu creation—from hand-roasted spice blends to weekend banana-leaf Sadhyas.</p>
+        </div>
+
+        <div class="chef-card">
+          <div class="chef-avatar">A</div>
+          <span class="role">Senior Sous Chef & Co-Founder</span>
+          <h3>Chef Anand</h3>
+          <p>Specialist in coastal seafood curries, Alleppey fish moilee, and authentic Thalassery dum biryanis.</p>
+        </div>
+
+        <div class="chef-card">
+          <div class="chef-avatar">S</div>
+          <span class="role">Grill Chef & Co-Founder</span>
+          <h3>Shafeek Bro</h3>
+          <p>Master of hand-tossed flaky Malabar parottas, crispy appams, and traditional jaggery payasams.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Current Residency & Table Booking -->
+  <section id="book" class="section booking-section">
+    <div class="container booking-box">
+      <div class="booking-info">
+        <span class="tag">Current Kitchen Location</span>
+        <h2>Dine with Chef Arjun</h2>
+        <p>We are currently serving from our leased partner kitchen in the UK. Book a table below or join our mailing list to be the first invited when our permanent restaurant opens!</p>
+        <ul class="info-list">
+          <li><strong>Current Residency:</strong> 123, Manchester, xyz987</li>
+          <li><strong>Direct Chef Line:</strong> +44 20 872 232 77</li>
+          <li><strong>Opening Hours:</strong> Mon–Sun, 03:00 PM – 10:00 PM</li>
+        </ul>
+      </div>
+
+             <form id="bookingForm" class="booking-form" novalidate>
+        <h3>Reserve a Table</h3>
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="e.g. Anand Surendran" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">UK Mobile</label>
+            <input
+              type="tel"
+              id="phone"
+              placeholder="+441461141784"
+              inputmode="tel"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="guests">Guests</label>
+            <select id="guests">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5">5 Guests</option>
+              <option value="6+">6+ Guests</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Date</label>
+            <input type="date" id="date" required />
+          </div>
+          <div class="form-group">
+            <label for="time">Time (3:00 PM – 10:00 PM)</label>
+            <input type="time" id="time" min="15:00" max="22:00" value="19:30" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="notes">Remarks (Optional)</label>
+          <input type="text" id="notes" placeholder="e.g. dietary Restrictions, high chair, Sadhya pre-order..." />
+        </div>
+        <button type="button" id="bookBtn" class="btn btn-primary full-width">Confirm Booking</button>
+        <p id="bookingMessage" class="booking-msg" aria-live="polite"></p>
+      </form>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <a href="#home" class="logo">Arjun's <span>Kitchen</span></a>
+        <p>Authentic Kerala Cuisine by Chef Arjun, Chef Anand & Shafeek Bro.</p>
+      </div>
+      <p class="copyright">&copy; 2026 Arjun's Kitchen UK. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
